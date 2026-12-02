@@ -11,7 +11,7 @@ const LINE =
   "I begged for one glass of water and got a motivational poster that says 'grow through what you go through.'";
 
 function main(): void {
-  const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+  const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
   mkdirSync(outDir, { recursive: true });
 
   const text = LINE.trim();
